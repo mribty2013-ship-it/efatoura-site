@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>eFatoura — Le logiciel de facturation et de comptabilité 100 % marocain</title>
-  <meta name="description" content="eFatoura, le logiciel de facturation et de comptabilité 100 % marocain : factures conformes, factures fournisseurs reçues automatiquement, TVA, paie, comptable connecté, prêt pour la facture électronique DGI. Disponible sur Windows 10 et 11, et dans le navigateur.">
+  <meta name="description" content="eFatoura, le logiciel de facturation et de comptabilité 100 % marocain : factures conformes, factures fournisseurs reçues automatiquement, TVA, paie, comptable connecté, prêt pour la facture électronique DGI. Disponible sur Windows, Android et navigateur.">
   <link rel="canonical" href="https://efatoura.ma/">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0F0D2E">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_MA">
@@ -14,7 +15,13 @@
   <meta property="og:description" content="Déposez, créez, suivez et validez vos factures ; votre comptable contrôle, commente, exporte et archive. Sans perdre de temps ni de documents.">
   <meta property="og:url" content="https://efatoura.ma/">
   <meta property="og:image" content="https://efatoura.ma/assets/img/cockpit.png">
+  <meta property="og:image:width" content="1800">
+  <meta property="og:image:height" content="1320">
+  <meta property="og:image:alt" content="Interface eFatoura — facturation et comptabilité au Maroc">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="eFatoura — le logiciel de facturation et de comptabilité 100 % marocain">
+  <meta name="twitter:description" content="Déposez, créez, suivez et validez vos factures ; votre comptable contrôle, commente, exporte et archive.">
+  <meta name="twitter:image" content="https://efatoura.ma/assets/img/cockpit.png">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="icon" href="assets/img/icon-256.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/icon-256.png">
@@ -25,14 +32,48 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "eFatoura",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Windows 10, Windows 11, navigateur",
-    "inLanguage": "fr-MA",
-    "url": "https://efatoura.ma/",
-    "description": "Plateforme 100 % marocaine, pour toutes les entreprises et leurs cabinets comptables et experts-comptables, de facturation, de comptabilité et de partage des factures entre les sociétés et leurs comptables. Disponible sur Windows 10 et 11, et dans le navigateur.",
-    "publisher": { "@type": "Organization", "name": "eFatoura", "url": "https://efatoura.ma/", "email": "factures@efatoura.ma" }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://efatoura.ma/#organisation",
+        "name": "eFatoura",
+        "url": "https://efatoura.ma/",
+        "logo": "https://efatoura.ma/assets/img/icon-256.png",
+        "email": "factures@efatoura.ma",
+        "telephone": "+212669797991",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "MA"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://efatoura.ma/#site",
+        "url": "https://efatoura.ma/",
+        "name": "eFatoura",
+        "inLanguage": "fr-MA",
+        "publisher": { "@id": "https://efatoura.ma/#organisation" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://efatoura.ma/#logiciel",
+        "name": "eFatoura",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows 10, Windows 11, Android, Web",
+        "inLanguage": "fr-MA",
+        "url": "https://efatoura.ma/",
+        "downloadUrl": "https://efatoura.ma/telecharger.html",
+        "screenshot": "https://efatoura.ma/assets/img/cockpit.png",
+        "description": "Logiciel 100 % marocain de facturation et de comptabilité pour les entreprises et leurs cabinets : factures conformes, TVA, paie, collaboration comptable et préparation à la facture électronique DGI.",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://efatoura.ma/contact.html",
+          "priceCurrency": "MAD",
+          "availability": "https://schema.org/InStock"
+        },
+        "publisher": { "@id": "https://efatoura.ma/#organisation" }
+      }
+    ]
   }
   </script>
 </head>

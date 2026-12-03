@@ -1,4 +1,13 @@
 User-agent: *
 Allow: /
 
+# Fichiers techniques / binaires hors SEO
+Disallow: /updates/
+Disallow: /app/assets/
+Disallow: /app/canvaskit/
+Disallow: /app/flutter.js
+Disallow: /app/flutter_bootstrap.js
+Disallow: /app/flutter_service_worker.js
+Disallow: /app/main.dart.js
+
 Sitemap: https://efatoura.ma/sitemap.xml

@@ -20,8 +20,10 @@ foreach ($f in Get-ChildItem (Join-Path $PSScriptRoot 'pages') -Filter *.html) {
       $cur = if ($_[0] -eq $f.Name) { ' aria-current="page"' } else { '' }
       "      <li><a href=`"$($_[0])`"$cur>$($_[1])</a></li>"
     }) -join "`n"
+  $robots = if ($meta.ContainsKey('robots') -and $meta.robots) { $meta.robots } else { 'index, follow' }
   $page = $layout.Replace('{{title}}', $meta.title).Replace('{{description}}', $meta.description).
-    Replace('{{path}}', $f.Name).Replace('{{nav}}', $links).Replace('{{content}}', $body.Trim())
+    Replace('{{path}}', $f.Name).Replace('{{nav}}', $links).Replace('{{content}}', $body.Trim()).
+    Replace('{{robots}}', $robots)
   [IO.File]::WriteAllText((Join-Path $root $f.Name), $page, (New-Object Text.UTF8Encoding $false))
   Write-Host "Page : $($f.Name)"
 }

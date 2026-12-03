@@ -72,6 +72,36 @@
           "availability": "https://schema.org/InStock"
         },
         "publisher": { "@id": "https://efatoura.ma/#organisation" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://efatoura.ma/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Mon comptable doit-il aussi utiliser eFatoura ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "C'est préférable : il accède alors directement à vos factures et justificatifs, commente, demande les pièces manquantes et exporte les écritures. Vous choisissez son niveau d'accès et pouvez le modifier à tout moment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "eFatoura est-elle prête pour la facture électronique au Maroc ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "eFatoura produit déjà un export UBL 2.1 avec les identifiants marocains, contrôle les factures et prépare le branchement à la plateforme DGI. Aucun agrément officiel n'existe tant que le décret d'application détaillé et les spécifications ne sont pas publiés. Détails : https://efatoura.ma/facture-electronique-maroc.html"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sur quels appareils fonctionne eFatoura ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Windows 1.10.0 avec mises à jour automatiques, version navigateur, et APK Android 1.10.0 hors Google Play. iPhone et Mac ne sont pas encore disponibles."
+            }
+          }
+        ]
       }
     ]
   }
@@ -82,7 +112,7 @@
 
 <header class="site-header">
   <nav class="container nav" aria-label="Navigation principale">
-    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="38" height="38"><span><b>e</b>Fatoura</span></a>
+    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="eFatoura" width="38" height="38"><span><b>e</b>Fatoura</span></a>
     <ul class="nav-links">
       <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
       <li><a href="nouveautes.html">Nouveautés</a></li>
@@ -419,7 +449,7 @@
         <details class="reveal"><summary>Comment arrivent les factures de mes fournisseurs ?</summary>
           <p>Vos fournisseurs envoient leur PDF à l'adresse de réception de votre société (…@factures.efatoura.ma), vous scannez les factures papier avec le téléphone, et les fournisseurs qui utilisent eFatoura vous les envoient directement par votre ICE. Elles arrivent lues et préremplies dans « Factures reçues » : vous acceptez ou refusez, et le fournisseur est créé à l'acceptation.</p></details>
         <details class="reveal"><summary>eFatoura est-elle prête pour la facture électronique au Maroc ?</summary>
-          <p>eFatoura produit déjà le fichier UBL 2.1 avec les identifiants marocains, gère la signature électronique, contrôle les factures avant envoi et suit leurs statuts. Le branchement à la plateforme de la DGI sera activé dès la publication du décret et des spécifications officielles, attendue avant l'obligation des PME annoncée pour 2027‑2028.</p></details>
+          <p>eFatoura produit déjà un export UBL 2.1 avec les identifiants marocains, contrôle les factures et prépare le branchement DGI. Tant que le décret d'application détaillé n'est pas publié, aucun éditeur ne peut revendiquer un agrément officiel. Voir le guide <a href="facture-electronique-maroc.html">facture électronique au Maroc</a>.</p></details>
         <details class="reveal"><summary>Mon fournisseur n'utilise pas eFatoura : comment recevoir ses factures ?</summary>
           <p>Il n'a rien à installer : il envoie simplement son PDF à l'adresse de réception de votre société. Vous pouvez lui écrire en un clic depuis eFatoura pour lui communiquer cette adresse.</p></details>
         <details class="reveal"><summary>Que se passe-t-il si je me trompe sur une facture émise ?</summary>
@@ -451,13 +481,14 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="34" height="34"><span><b>e</b>Fatoura</span></a>
+        <a class="brand" href="./"><img src="assets/img/logo.svg" alt="eFatoura" width="34" height="34"><span><b>e</b>Fatoura</span></a>
         <p style="margin-top:14px">La plateforme 100 % marocaine qui connecte les sociétés, leurs comptables et leurs documents financiers. Conçue, développée et éditée au Maroc.</p>
       </div>
       <div><h4>Produit</h4><ul>
         <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
         <li><a href="cabinets.html">Cabinets &amp; experts</a></li>
         <li><a href="securite.html">Sécurité &amp; conformité</a></li>
+        <li><a href="facture-electronique-maroc.html">Facture électronique Maroc</a></li>
         <li><a href="telecharger.html">Télécharger</a></li>
         <li><a href="nouveautes.html">Nouveautés</a></li>
         <li><a href="a-propos.html">Notre histoire</a></li>

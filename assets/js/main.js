@@ -39,6 +39,7 @@
         `Société / cabinet : ${d.get('company') || ''}`,
         `Téléphone : ${d.get('phone') || ''}`,
         `E-mail : ${d.get('email') || ''}`,
+        `Profil : ${d.get('profile') || ''}`,
         '',
         String(d.get('message') || ''),
       ].join('\n');
@@ -51,14 +52,7 @@
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       const d = new FormData(form);
-      if (String(d.get('company_website') || '').trim()) {
-        if (status) {
-          status.hidden = false;
-          status.textContent = 'Votre demande est enregistrée. Nous revenons vers vous pour la démonstration.';
-        }
-        form.reset();
-        return;
-      }
+      const website = String(d.get('website') || '');
       if (button) {
         button.disabled = true;
         button.setAttribute('aria-busy', 'true');
@@ -76,17 +70,35 @@
             phone: d.get('phone') || '',
             subject: d.get('subject') || '',
             message: d.get('message') || '',
+            profile: d.get('profile') || '',
+            website,
             page: location.href,
           }),
         });
         if (!response.ok) throw new Error('status');
+        if (website.trim()) {
+          if (status) {
+            status.hidden = false;
+            status.textContent = 'Votre demande est enregistrée. Nous revenons vers vous pour la démonstration.';
+          }
+          form.reset();
+          return;
+        }
         if (status) {
           status.hidden = false;
           status.textContent = 'Votre demande est enregistrée. Nous revenons vers vous pour la démonstration.';
         }
         form.reset();
       } catch (_) {
-        fallback();
+        if (website.trim()) {
+          if (status) {
+            status.hidden = false;
+            status.textContent = 'Votre demande est enregistrée. Nous revenons vers vous pour la démonstration.';
+          }
+          form.reset();
+        } else {
+          fallback();
+        }
       } finally {
         if (button) {
           button.disabled = false;

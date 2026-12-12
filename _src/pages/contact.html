@@ -13,9 +13,17 @@
     <form id="contact-form" class="card reveal">
       <h3>Votre demande</h3>
       <div class="hp" aria-hidden="true">
-        <label for="company_website">Site web</label>
-        <input id="company_website" name="company_website" tabindex="-1" autocomplete="off">
+        <label for="website">Site web</label>
+        <input id="website" name="website" tabindex="-1" autocomplete="off">
       </div>
+      <label for="profile">Profil</label>
+      <select id="profile" name="profile" required>
+        <option value="">Choisir</option>
+        <option value="entreprise">Entreprise</option>
+        <option value="cabinet">Cabinet comptable / fiduciaire</option>
+        <option value="expert">Expert-comptable / auditeur</option>
+        <option value="autre">Autre</option>
+      </select>
       <label for="name">Nom et prénom</label>
       <input id="name" name="name" required autocomplete="name">
       <label for="company">Société, cabinet ou groupe</label>
@@ -35,7 +43,7 @@
         <option>Assistance</option>
       </select>
       <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" placeholder="Nombre de sociétés, volume de factures, besoins particuliers…"></textarea>
+      <textarea id="message" name="message" rows="5" required placeholder="Nombre de sociétés, volume de factures, besoins particuliers…"></textarea>
       <p style="margin-top:18px"><button class="btn btn-primary" id="contact-submit" type="submit">Envoyer la demande</button></p>
       <p id="contact-status" class="contact-status" role="status" aria-live="polite" hidden></p>
       <p class="muted" style="font-size:.85rem">La demande est envoyée pour que nous puissions vous répondre (loi 09‑08). Si l'envoi automatique échoue, écrivez à <a href="mailto:contact@efatoura.ma">contact@efatoura.ma</a> ou appelez le <a href="tel:+212669797991">06 69 79 79 91</a>. Téléphone fixe : <span class="a-fournir">[À FOURNIR : numéro de téléphone fixe]</span>.</p>

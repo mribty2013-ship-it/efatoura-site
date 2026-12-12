@@ -25,6 +25,10 @@ foreach ($f in Get-ChildItem (Join-Path $PSScriptRoot 'pages') -Filter *.html) {
   $page = $layout.Replace('{{title}}', $meta.title).Replace('{{description}}', $meta.description).
     Replace('{{path}}', $f.Name).Replace('{{nav}}', $links).Replace('{{content}}', $body.Trim()).
     Replace('{{robots}}', $robots)
+  $spa = [regex]::Match($page, '<script id="efatoura-app-spa">.*?</script>')
+  if ($spa.Success) {
+    $page = $page.Remove($spa.Index, $spa.Length).Replace('<head>', '<head>' + "`n  " + $spa.Value)
+  }
   [IO.File]::WriteAllText((Join-Path $root $f.Name), $page, (New-Object Text.UTF8Encoding $false))
   Write-Host "Page : $($f.Name)"
 }

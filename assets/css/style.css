@@ -382,6 +382,21 @@ section { padding: 96px 0; }
 .offer-points { list-style: none; padding: 0; margin: 8px 0 18px; display: grid; gap: 18px; }
 .offer-points strong { display: block; color: var(--ink); font-size: 1.05rem; }
 @media (max-width: 560px) { .offer-panel { padding: 28px 20px; } }
+.legal-sheet { margin: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #fff; }
+.legal-sheet > div { display: grid; grid-template-columns: minmax(160px, 240px) 1fr; gap: 8px 18px; padding: 14px 18px; border-top: 1px solid var(--line); }
+.legal-sheet > div:first-child { border-top: 0; }
+.legal-sheet dt { margin: 0; font-weight: 800; color: var(--ink); }
+.legal-sheet dd { margin: 0; }
+.a-fournir { background: #fff6e8; color: #1e293b; border-bottom: 2px solid #8a6a2f; padding: 0 .15em; font-weight: 700; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.profiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.profiles-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.profile { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.profile h3 { margin-bottom: 4px; }
+.profile .ask { margin: 12px 0 0; font-weight: 800; color: var(--ink); }
+@media (max-width: 900px) { .profiles, .profiles-3 { grid-template-columns: 1fr; } .legal-sheet > div { grid-template-columns: 1fr; } }
+.contact-status { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--majorelle-soft); color: var(--ink); }
+.contact-status[hidden] { display: none; }
 .pillar-block { margin-top: 28px; }
 .pillar-block h3 { margin-bottom: 8px; }
 @media (max-width: 1080px) { .plans { grid-template-columns: repeat(3, 1fr); row-gap: 26px; } }

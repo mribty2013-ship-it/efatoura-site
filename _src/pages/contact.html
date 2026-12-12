@@ -1,10 +1,10 @@
 <!-- title: Contact et démonstration — eFatoura -->
-<!-- description: Demandez une démonstration d'eFatoura pour votre société ou votre cabinet comptable, ou posez-nous vos questions. -->
+<!-- description: Demandez une démonstration d'eFatoura pour une entreprise marocaine de toute taille ou pour un cabinet. Accès gratuit au lancement de janvier 2027, sans engagement. -->
 <section class="page-hero">
   <div class="container">
     <span class="badge">Contact</span>
     <h1>Demandez une démonstration</h1>
-    <p>Société ou cabinet comptable : dites-nous en quelques mots votre besoin, nous revenons vers vous rapidement.</p>
+    <p>Entreprise ou cabinet : dites-nous votre besoin. Accès gratuit — lancement janvier 2027, sans engagement, pour les premiers cabinets partenaires et entreprises pilotes.</p>
   </div>
 </section>
 
@@ -12,9 +12,13 @@
   <div class="container contact-grid">
     <form id="contact-form" class="card reveal">
       <h3>Votre demande</h3>
+      <div class="hp" aria-hidden="true">
+        <label for="company_website">Site web</label>
+        <input id="company_website" name="company_website" tabindex="-1" autocomplete="off">
+      </div>
       <label for="name">Nom et prénom</label>
       <input id="name" name="name" required autocomplete="name">
-      <label for="company">Société, cabinet ou fiduciaire</label>
+      <label for="company">Société, cabinet ou groupe</label>
       <input id="company" name="company" autocomplete="organization">
       <label for="email">E-mail</label>
       <input id="email" name="email" type="email" required autocomplete="email">
@@ -23,7 +27,7 @@
       <label for="subject">Objet</label>
       <select id="subject" name="subject">
         <option>Demande de démonstration</option>
-        <option>Cabinet ou expert-comptable : réserver l'offre de lancement 2026</option>
+        <option>Accès gratuit — Lancement janvier 2027</option>
         <option>Entreprise : équiper ma société ou mon groupe</option>
         <option>Cabinet comptable ou fiduciaire : équiper mes clients</option>
         <option>Expert-comptable ou auditeur : accès de révision</option>
@@ -32,26 +36,33 @@
       </select>
       <label for="message">Message</label>
       <textarea id="message" name="message" rows="5" placeholder="Nombre de sociétés, volume de factures, besoins particuliers…"></textarea>
-      <p style="margin-top:18px"><button class="btn btn-primary" type="submit">Envoyer la demande</button></p>
-      <p class="muted" style="font-size:.85rem">Le bouton ouvre votre messagerie avec le message prérempli. Vos informations servent uniquement à répondre à votre demande (loi 09‑08).</p>
+      <p style="margin-top:18px"><button class="btn btn-primary" id="contact-submit" type="submit">Envoyer la demande</button></p>
+      <p id="contact-status" class="contact-status" role="status" aria-live="polite" hidden></p>
+      <p class="muted" style="font-size:.85rem">La demande est envoyée pour que nous puissions vous répondre (loi 09‑08). Si l'envoi automatique échoue, écrivez à <a href="mailto:contact@efatoura.ma">contact@efatoura.ma</a> ou appelez le <a href="tel:+212669797991">06 69 79 79 91</a>. Téléphone fixe : <span class="a-fournir">[À FOURNIR : numéro de téléphone fixe]</span>.</p>
     </form>
     <div class="reveal" style="display:grid;gap:18px;align-content:start">
       <div class="dark-band">
         <h3>Écrivez-nous directement</h3>
-        <p><a href="mailto:factures@efatoura.ma" style="color:#fff;font-weight:800;font-size:1.2rem">factures@efatoura.ma</a></p>
+        <p><a href="mailto:contact@efatoura.ma" style="color:#fff;font-weight:800;font-size:1.2rem">contact@efatoura.ma</a></p>
         <p style="margin:0"><a href="tel:+212669797991" style="color:#fff;font-weight:800">06 69 79 79 91</a></p>
-        <p style="margin:0">Démonstration en ligne de 20 minutes, sur votre propre activité.</p>
+        <p style="margin:0"><span class="a-fournir">[À FOURNIR : numéro de téléphone fixe]</span></p>
+        <p>Démonstration en ligne de 20 minutes, sur votre propre activité.</p>
       </div>
       <div class="card">
         <h3>Ce que nous vous montrons</h3>
         <ul class="checklist">
-          <li>Réception et lecture automatique d'une facture fournisseur</li>
-          <li>Circuit de validation et échanges avec le comptable</li>
+          <li>Réception et lecture d'une facture fournisseur</li>
+          <li>Circuit de validation et échanges avec le cabinet</li>
           <li>Tableau de bord, trésorerie et TVA</li>
-          <li>Espace cabinet et clôture mensuelle</li>
+          <li>Espace cabinet, pré-clôture et paie</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
-<script>if (/offre=lancement/.test(location.search)) { var sel = document.getElementById('subject'); if (sel) sel.value = "Cabinet ou expert-comptable : réserver l'offre de lancement 2026"; }</script>
+<script>
+if (/offre=lancement/.test(location.search)) {
+  var sel = document.getElementById('subject');
+  if (sel) sel.value = 'Accès gratuit — Lancement janvier 2027';
+}
+</script>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité (loi 09‑08) — eFatoura</title>
-  <meta name="description" content="Comment eFatoura protège vos données personnelles, conformément à la loi marocaine n° 09‑08.">
+  <meta name="description" content="Comment eFatoura protège les données personnelles, où elles sont hébergées, et quels sous-traitants interviennent, conformément à la loi n° 09-08.">
   <link rel="canonical" href="https://efatoura.ma/confidentialite.html">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0f172a">
@@ -12,7 +12,7 @@
   <meta property="og:locale" content="fr_MA">
   <meta property="og:site_name" content="eFatoura">
   <meta property="og:title" content="Politique de confidentialité (loi 09‑08) — eFatoura">
-  <meta property="og:description" content="Comment eFatoura protège vos données personnelles, conformément à la loi marocaine n° 09‑08.">
+  <meta property="og:description" content="Comment eFatoura protège les données personnelles, où elles sont hébergées, et quels sous-traitants interviennent, conformément à la loi n° 09-08.">
   <meta property="og:url" content="https://efatoura.ma/confidentialite.html">
   <meta property="og:image" content="https://efatoura.ma/assets/img/cockpit.png">
   <meta property="og:image:width" content="1800">
@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="Interface eFatoura — facturation et comptabilité au Maroc">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Politique de confidentialité (loi 09‑08) — eFatoura">
-  <meta name="twitter:description" content="Comment eFatoura protège vos données personnelles, conformément à la loi marocaine n° 09‑08.">
+  <meta name="twitter:description" content="Comment eFatoura protège les données personnelles, où elles sont hébergées, et quels sous-traitants interviennent, conformément à la loi n° 09-08.">
   <meta name="twitter:image" content="https://efatoura.ma/assets/img/cockpit.png">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="icon" href="assets/img/icon-256.png" type="image/png">
@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261212">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261212c">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -45,9 +45,9 @@
     <a class="brand" href="./"><img src="assets/img/logo.svg" alt="eFatoura" width="38" height="38"><span><b>e</b>Fatoura</span></a>
     <ul class="nav-links">
       <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
-      <li><a href="tarifs.html">Lancement</a></li>
-      <li><a href="nouveautes.html">Nouveautés</a></li>
+      <li><a href="tarifs.html">Tarifs</a></li>
       <li><a href="cabinets.html">Cabinets</a></li>
+      <li><a href="grands-comptes.html">Grands comptes</a></li>
       <li><a href="securite.html">Sécurité</a></li>
       <li><a href="telecharger.html">Télécharger</a></li>
       <li class="nav-demo"><a href="telecharger.html">Télécharger pour Windows</a></li>
@@ -68,18 +68,22 @@
 <section>
   <div class="container prose">
     <h2>Données collectées sur ce site</h2>
-    <p>Le site vitrine ne dépose pas de cookie publicitaire et ne comporte pas de formulaire enregistré sur nos serveurs : le formulaire de contact ouvre votre messagerie. Les informations que vous nous envoyez par e-mail (nom, société, coordonnées, message) servent uniquement à répondre à votre demande.</p>
+    <p>Le site vitrine ne dépose pas de cookie publicitaire. Le formulaire de contact envoie votre demande (nom, société, e-mail, téléphone, message) pour que nous puissions y répondre. Si l'envoi automatique échoue, le message peut être repris par e-mail à <a href="mailto:contact@efatoura.ma">contact@efatoura.ma</a>.</p>
     <h2>Données traitées dans la plateforme</h2>
-    <p>Dans l'application eFatoura, la société cliente reste responsable de ses données (clients, fournisseurs, factures, justificatifs). eFatoura les traite pour son compte, uniquement pour fournir le service : facturation, partage avec le comptable, archivage.</p>
+    <p>Dans l'application eFatoura, la société cliente reste responsable de ses données (clients, fournisseurs, factures, justificatifs, paie). eFatoura les traite pour son compte, uniquement pour fournir le service.</p>
     <h2>Sécurité</h2>
-    <p>Accès cloisonnés par société et par rôle, double authentification, échanges chiffrés, journal d'audit des accès et des actions, conformément à l'obligation de sécurité de la loi n° 09‑08 (protection contre la perte, l'altération, l'accès non autorisé et la diffusion illicite).</p>
+    <p>Accès cloisonnés par société et par rôle, authentification à deux facteurs, chiffrement des données bancaires sensibles, échanges en HTTPS, journal d'audit. Le détail est sur la page <a href="securite.html">sécurité</a>.</p>
+    <h2>Où sont hébergées vos données</h2>
+    <p>La plateforme cloud est hébergée chez <strong>Supabase</strong>, région Union européenne (<code>eu-central-1</code>, Francfort, Allemagne). Une <strong>option d'hébergement dédié 100&nbsp;% Maroc</strong> est disponible pour les cabinets et les grandes entreprises qui souhaitent conserver leurs données physiquement au Maroc.</p>
+    <p>Le transfert hors du Maroc est encadré par la <strong>loi n° 09‑08</strong> (articles relatifs au transfert de données vers un pays étranger). Il suppose une autorisation de la CNDP lorsque la loi l'exige. Référence de cette autorisation : <span class="a-fournir">[À FOURNIR : référence d'autorisation CNDP de transfert hors Maroc, le cas échéant]</span>.</p>
+    <p>La liste des sous-traitants, leur rôle et leur pays est tenue à jour sur <a href="sous-traitants.html">sous-traitants.html</a>.</p>
     <h2>Durées de conservation</h2>
-    <p>Les pièces comptables sont conservées pendant la durée légale applicable ; les demandes de contact, le temps nécessaire au traitement de la demande et au suivi commercial.</p>
+    <p>Les pièces comptables sont conservées pendant la durée légale applicable. Les demandes de contact le sont le temps du traitement et du suivi commercial.</p>
     <h2>Vos droits</h2>
-    <p>Vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression. Écrivez à <a href="mailto:factures@efatoura.ma">factures@efatoura.ma</a> ; les utilisateurs de la plateforme peuvent aussi exercer ces droits depuis l'Espace juridique de l'application.</p>
-    <h2>Autorité de contrôle</h2>
-    <p>Commission nationale de contrôle de la protection des données à caractère personnel (CNDP) — <a href="https://www.cndp.ma" rel="noopener">www.cndp.ma</a>.</p>
-    <p class="note">Numéro de déclaration ou d'autorisation CNDP de l'éditeur : à compléter.</p>
+    <p>Vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression. Écrivez à <a href="mailto:contact@efatoura.ma">contact@efatoura.ma</a>. Les utilisateurs de la plateforme peuvent aussi exercer ces droits depuis l'espace juridique de l'application.</p>
+    <h2>Démarche loi n° 09‑08</h2>
+    <p>La déclaration des traitements auprès de la Commission nationale de contrôle de la protection des données à caractère personnel (CNDP) est une formalité de l'éditeur. Elle n'est pas présentée ici comme déjà accomplie tant que le récépissé n'est pas publié. Numéro : <span class="a-fournir">[À FOURNIR : numéro de déclaration / récépissé CNDP]</span>.</p>
+    <p>CNDP — <a href="https://www.cndp.ma" rel="noopener">www.cndp.ma</a>.</p>
   </div>
 </section>
 </main>
@@ -93,8 +97,9 @@
       </div>
       <div><h4>Produit</h4><ul>
         <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
-        <li><a href="tarifs.html">Lancement</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
         <li><a href="cabinets.html">Cabinets &amp; experts</a></li>
+        <li><a href="grands-comptes.html">Grands comptes</a></li>
         <li><a href="securite.html">Sécurité &amp; conformité</a></li>
         <li><a href="facture-electronique-maroc.html">Facture électronique Maroc</a></li>
         <li><a href="telecharger.html">Télécharger</a></li>
@@ -103,17 +108,19 @@
       </ul></div>
       <div><h4>Contact</h4><ul>
         <li><a href="contact.html">Demander une démo</a></li>
-        <li><a href="mailto:factures@efatoura.ma">factures@efatoura.ma</a></li>
+        <li><a href="mailto:contact@efatoura.ma">contact@efatoura.ma</a></li>
         <li><a href="tel:+212669797991">06 69 79 79 91</a></li>
+        <li><span class="a-fournir">[À FOURNIR : numéro de téléphone fixe]</span></li>
       </ul></div>
       <div><h4>Légal</h4><ul>
         <li><a href="mentions-legales.html">Mentions légales</a></li>
         <li><a href="confidentialite.html">Confidentialité (loi 09-08)</a></li>
+        <li><a href="sous-traitants.html">Sous-traitants</a></li>
       </ul></div>
     </div>
     <div class="footer-bottom"><span>© <span data-year>2026</span> eFatoura. Tous droits réservés.</span><span>efatoura.ma</span></div>
   </div>
 </footer>
-<script src="assets/js/main.js?v=20261212" defer></script>
+<script src="assets/js/main.js?v=20261212c" defer></script>
 </body>
 </html>

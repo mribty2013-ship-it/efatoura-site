@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261212">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261212c">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -45,9 +45,9 @@
     <a class="brand" href="./"><img src="assets/img/logo.svg" alt="eFatoura" width="38" height="38"><span><b>e</b>Fatoura</span></a>
     <ul class="nav-links">
       <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
-      <li><a href="tarifs.html">Lancement</a></li>
-      <li><a href="nouveautes.html">Nouveautés</a></li>
+      <li><a href="tarifs.html">Tarifs</a></li>
       <li><a href="cabinets.html">Cabinets</a></li>
+      <li><a href="grands-comptes.html">Grands comptes</a></li>
       <li><a href="securite.html" aria-current="page">Sécurité</a></li>
       <li><a href="telecharger.html">Télécharger</a></li>
       <li class="nav-demo"><a href="telecharger.html">Télécharger pour Windows</a></li>
@@ -78,7 +78,7 @@
       <div class="card reveal"><h3>Rôles et droits</h3><p>Dirigeant, employé, validateur, auditeur, client, comptable administrateur ou consultant : chacun voit uniquement ce qui le concerne.</p></div>
       <div class="card reveal"><h3>MFA</h3><p>Second facteur pour les accès du cabinet et des dirigeants. Les autres rôles peuvent l'activer.</p></div>
       <div class="card reveal"><h3>Journal d'audit</h3><p>Création, modification, validation, rejet, export et téléchargement : chaque action est horodatée.</p></div>
-      <div class="card reveal"><h3>Chiffrement des données sensibles</h3><p>Les champs sensibles sont chiffrés avant d'être enregistrés. Le coffre hors ligne de l'application est chiffré. Les échanges passent en HTTPS.</p></div>
+      <div class="card reveal"><h3>Chiffrement</h3><p>Au repos : les RIB et IBAN sont chiffrés par l'application en AES-256 avant enregistrement. Les disques de la base et du stockage sont chiffrés au repos (AES-256) par l'hébergeur. En transit : HTTPS, TLS 1.2 ou ultérieur. Le coffre hors ligne de l'application est chiffré.</p></div>
       <div class="card reveal"><h3>Archivage</h3><p>Factures figées à l'émission, archive horodatée, clôture mensuelle qui verrouille les pièces du mois.</p></div>
     </div>
   </div>
@@ -94,8 +94,20 @@
       <div class="card reveal"><h3>Règles appliquées par la base de données</h3><p>Le cloisonnement entre sociétés et les droits de chaque rôle sont vérifiés par le serveur sur chaque table, même si quelqu'un contourne l'écran.</p></div>
       <div class="card reveal"><h3>Clôtures verrouillées</h3><p>La clôture mensuelle et l'archivage des exercices figent les pièces : rien n'est supprimé, tout reste consultable pendant la durée légale.</p></div>
       <div class="card reveal"><h3>Mises à jour vérifiées</h3><p>Chaque mise à jour de l'application Windows est vérifiée par empreinte numérique avant installation, jamais installée pendant une saisie, avec retour automatique à la version précédente en cas de problème.</p></div>
-      <div class="card reveal"><h3>Hébergement</h3><p>L'architecture est prête pour un hébergement au Maroc. Le cloisonnement des dossiers ne dépend pas de l'écran : il est appliqué par la base.</p></div>
+      <div class="card reveal"><h3>Hébergement</h3><p>Plateforme actuelle : Supabase, Union européenne (Francfort). Option dédiée au Maroc pour les cabinets et les grandes entreprises. Le cloisonnement des dossiers est appliqué par la base.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container prose">
+    <h2>Où sont hébergées vos données</h2>
+    <p>La plateforme cloud est chez <strong>Supabase</strong>, région Union européenne (<code>eu-central-1</code>, Francfort, Allemagne). Une <strong>option d'hébergement dédié 100&nbsp;% Maroc</strong> est disponible pour les cabinets et les grandes entreprises qui veulent que les données restent physiquement au Maroc.</p>
+    <p>Sous-traitants, rôle et pays : <a href="sous-traitants.html">sous-traitants.html</a>.</p>
+    <p>Le transfert hors du Maroc relève de la <strong>loi n° 09‑08</strong>. Référence d'autorisation CNDP : <span class="a-fournir">[À FOURNIR : référence d'autorisation CNDP de transfert hors Maroc, le cas échéant]</span>.</p>
+    <h2>Sauvegardes et disponibilité</h2>
+    <p>L'architecture prévoit des sauvegardes chiffrées quotidiennes de la base. La durée de rétention publiée et la date du dernier essai de restauration ne sont pas affichées tant qu'elles ne sont pas fixées : <span class="a-fournir">[À FOURNIR : durée de rétention des sauvegardes et date du dernier test de restauration]</span>.</p>
+    <p>Aucun pourcentage de disponibilité n'est contractuel sur ce site. <span class="a-fournir">[À FOURNIR : objectif SLA contractuel, ex. 99,5 % ou 99,9 %]</span></p>
   </div>
 </section>
 
@@ -122,8 +134,9 @@
       </div>
       <div><h4>Produit</h4><ul>
         <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
-        <li><a href="tarifs.html">Lancement</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
         <li><a href="cabinets.html">Cabinets &amp; experts</a></li>
+        <li><a href="grands-comptes.html">Grands comptes</a></li>
         <li><a href="securite.html">Sécurité &amp; conformité</a></li>
         <li><a href="facture-electronique-maroc.html">Facture électronique Maroc</a></li>
         <li><a href="telecharger.html">Télécharger</a></li>
@@ -132,17 +145,19 @@
       </ul></div>
       <div><h4>Contact</h4><ul>
         <li><a href="contact.html">Demander une démo</a></li>
-        <li><a href="mailto:factures@efatoura.ma">factures@efatoura.ma</a></li>
+        <li><a href="mailto:contact@efatoura.ma">contact@efatoura.ma</a></li>
         <li><a href="tel:+212669797991">06 69 79 79 91</a></li>
+        <li><span class="a-fournir">[À FOURNIR : numéro de téléphone fixe]</span></li>
       </ul></div>
       <div><h4>Légal</h4><ul>
         <li><a href="mentions-legales.html">Mentions légales</a></li>
         <li><a href="confidentialite.html">Confidentialité (loi 09-08)</a></li>
+        <li><a href="sous-traitants.html">Sous-traitants</a></li>
       </ul></div>
     </div>
     <div class="footer-bottom"><span>© <span data-year>2026</span> eFatoura. Tous droits réservés.</span><span>efatoura.ma</span></div>
   </div>
 </footer>
-<script src="assets/js/main.js?v=20261212" defer></script>
+<script src="assets/js/main.js?v=20261212c" defer></script>
 </body>
 </html>

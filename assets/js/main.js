@@ -1,4 +1,4 @@
-// Menu mobile, apparition au défilement, année du pied de page, formulaire de contact (mailto).
+// Menu mobile, apparition au défilement, année du pied de page, formulaire de contact.
 (() => {
   const header = document.querySelector('.site-header');
   const toggle = document.querySelector('.menu-toggle');
@@ -29,8 +29,9 @@
 
   const form = document.querySelector('#contact-form');
   if (form) {
-    form.addEventListener('submit', (ev) => {
-      ev.preventDefault();
+    const status = document.querySelector('#contact-status');
+    const button = document.querySelector('#contact-submit');
+    const fallback = () => {
       const d = new FormData(form);
       const subject = `${d.get('subject') || 'Contact'} — ${d.get('company') || d.get('name') || 'eFatoura'}`;
       const body = [
@@ -41,7 +42,58 @@
         '',
         String(d.get('message') || ''),
       ].join('\n');
-      window.location.href = `mailto:factures@efatoura.ma?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const mail = `mailto:contact@efatoura.ma?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      if (status) {
+        status.hidden = false;
+        status.innerHTML = `L'envoi automatique n'a pas abouti. Écrivez à <a href="${mail}">contact@efatoura.ma</a> ou appelez le <a href="tel:+212669797991">06 69 79 79 91</a>.`;
+      }
+    };
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const d = new FormData(form);
+      if (String(d.get('company_website') || '').trim()) {
+        if (status) {
+          status.hidden = false;
+          status.textContent = 'Votre demande est enregistrée. Nous revenons vers vous pour la démonstration.';
+        }
+        form.reset();
+        return;
+      }
+      if (button) {
+        button.disabled = true;
+        button.setAttribute('aria-busy', 'true');
+        button.textContent = 'Envoi…';
+      }
+      if (status) status.hidden = true;
+      try {
+        const response = await fetch('https://istggiyhuapxnocalxcv.supabase.co/functions/v1/contact-inquiry', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: d.get('name') || '',
+            company: d.get('company') || '',
+            email: d.get('email') || '',
+            phone: d.get('phone') || '',
+            subject: d.get('subject') || '',
+            message: d.get('message') || '',
+            page: location.href,
+          }),
+        });
+        if (!response.ok) throw new Error('status');
+        if (status) {
+          status.hidden = false;
+          status.textContent = 'Votre demande est enregistrée. Nous revenons vers vous pour la démonstration.';
+        }
+        form.reset();
+      } catch (_) {
+        fallback();
+      } finally {
+        if (button) {
+          button.disabled = false;
+          button.removeAttribute('aria-busy');
+          button.textContent = 'Envoyer la demande';
+        }
+      }
     });
   }
 })();

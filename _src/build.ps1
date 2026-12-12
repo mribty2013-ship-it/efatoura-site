@@ -6,9 +6,10 @@ $layout = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'layout.html'))
 $eAcute = [char]0x00E9
 $nav = @(
   @('fonctionnalites.html', "Fonctionnalit${eAcute}s"),
+  @('tarifs.html', 'Tarifs'),
   @('nouveautes.html', "Nouveaut${eAcute}s"),
-  @('cabinets.html', 'Cabinets &amp; experts'),
-  @('securite.html', "S${eAcute}curit${eAcute} &amp; conformit${eAcute}"),
+  @('cabinets.html', 'Cabinets'),
+  @('securite.html', "S${eAcute}curit${eAcute}"),
   @('telecharger.html', "T${eAcute}l${eAcute}charger")
 )
 foreach ($f in Get-ChildItem (Join-Path $PSScriptRoot 'pages') -Filter *.html) {

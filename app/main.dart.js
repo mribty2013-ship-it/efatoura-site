@@ -10572,7 +10572,7 @@ if(J.bm(n)===0){q="Rien \xe0 envoyer : aucun incident not\xe9 sur ce poste."
 s=1
 break}m=t.N
 s=8
-return A.d(a.P("client_error_reports").dL(0,A.w(["app_version","1.14.0","platform",A.bY().b,"summary",n],m,m)),$async$ajL)
+return A.d(a.P("client_error_reports").dL(0,A.w(["app_version","1.14.1","platform",A.bY().b,"summary",n],m,m)),$async$ajL)
 case 8:s=9
 return A.d(A.bd_(),$async$ajL)
 case 9:q="R\xe9sum\xe9 technique envoy\xe9. Aucune facture n'y figure."
@@ -10634,7 +10634,7 @@ h.a=g+B.bC.pL(A.w(["event_id",i,"level","error","platform","other","message",A.w
 n=h
 p=4
 g=d.b
-m=A.w(["content-type","application/x-sentry-envelope","x-sentry-auth","Sentry sentry_version=7, sentry_key="+d.a+", sentry_client=efatoura/1.14.0"],m,m)
+m=A.w(["content-type","application/x-sentry-envelope","x-sentry-auth","Sentry sentry_version=7, sentry_key="+d.a+", sentry_client=efatoura/1.14.1"],m,m)
 f=n.a
 s=7
 return A.d(A.eir(g,f.charCodeAt(0)==0?f:f,null,m).xx(0,B.eT),$async$bI7)
@@ -132530,7 +132530,7 @@ case 6:if(d.a==null){i=A.dMS(n.e,B.M1)
 d.a=i.f}i=l
 h=m
 h=h==null?null:h.a
-e=A.el3(h,i,n.e,"1.14.0")
+e=A.el3(h,i,n.e,"1.14.1")
 if(a0.e==null){s=1
 break}s=11
 return A.d(A.z7(new A.bgt(d,n,c,e,a0),a0,!1,null,t.H),$async$Gi)
@@ -155835,7 +155835,7 @@ i.toString
 i=A.b4(B.C,A.a([o,j,A.aE(!1,A.c(i.gaqL(),b,b,b,b,b,b,b,b),b,b,!0,b,b,new A.bIv(),b,b)],h),B.ai,B.C,0,4)
 q=A.P(a2,B.w,q)
 q.toString
-k.push(A.bc(A.I(A.a([p,B.N,i,A.c(q.gaqH(),b,b,b,b,b,b,b,b),B.H,B.axW,B.N,B.axU,B.H,A.e2(A.c("eFatoura 1.14.0",b,b,b,b,A.D(a2).ok.Q,b,b,b),b,b),B.N,A.e2(A.aE(!1,B.czq,b,b,!0,b,b,new A.bIw(a3,a2),b,b),b,b)],h),B.ae,B.p,B.r,B.u),b,b,b,a0,b))
+k.push(A.bc(A.I(A.a([p,B.N,i,A.c(q.gaqH(),b,b,b,b,b,b,b,b),B.H,B.axW,B.N,B.axU,B.H,A.e2(A.c("eFatoura 1.14.1",b,b,b,b,A.D(a2).ok.Q,b,b,b),b,b),B.N,A.e2(A.aE(!1,B.czq,b,b,!0,b,b,new A.bIw(a3,a2),b,b),b,b)],h),B.ae,B.p,B.r,B.u),b,b,b,a0,b))
 return A.bv(m,b,A.bg(A.a([new A.bG(A.I(k,B.I,B.p,B.r,B.u),760,b,b)],h),b,B.aK,b,B.P,!1),b,b)},
 N7(a,b,c,d){return this.bI7(a,b,c,d)},
 bI7(a,b,c,d){var s=0,r=A.n(t.H),q,p=2,o=[],n,m,l,k,j,i,h

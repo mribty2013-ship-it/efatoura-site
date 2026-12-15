@@ -3,7 +3,7 @@
   "notify_email": "factures@efatoura.ma",
   "android": {
     "status": "public",
-    "url": "https://github.com/mribty2013-ship-it/efatoura-site/releases/download/v1.14.0/eFatoura-1.14.0.apk"
+    "url": "https://github.com/mribty2013-ship-it/efatoura-site/releases/download/v1.14.1/eFatoura-1.14.1.apk"
   },
   "ios": {
     "status": "soon",
@@ -15,6 +15,6 @@
   },
   "windows": {
     "status": "public",
-    "url": "https://github.com/mribty2013-ship-it/efatoura-site/releases/download/v1.14.0/eFatoura-Setup-1.14.0.exe"
+    "url": "https://github.com/mribty2013-ship-it/efatoura-site/releases/download/v1.14.1/eFatoura-Setup-1.14.1.exe"
   }
 }

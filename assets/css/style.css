@@ -396,3 +396,59 @@ section { padding: 96px 0; }
 .resa-steps { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
 @media (max-width: 560px) { .resa-choice { grid-template-columns: 1fr; } }
 .resa-ok { align-self: start; scroll-margin-top: 110px; }
+
+/* ---------- Formulaire de contact (API) & WhatsApp ---------- */
+.btn:disabled { opacity: .68; cursor: wait; transform: none !important; }
+.btn-wa {
+  background: #15803d; color: #fff;
+  box-shadow: 0 10px 24px -10px rgba(21, 128, 61, .75);
+}
+.btn-wa:hover { background: #166534; transform: translateY(-1px); }
+.hp-field {
+  position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;
+}
+.contact-grid [aria-invalid="true"] {
+  border-color: var(--overdue); background: #fff;
+}
+.form-status {
+  margin-top: 14px; padding: 14px 16px; border-radius: 12px;
+  font-size: .94rem; line-height: 1.5; border: 1px solid transparent;
+}
+.form-status[hidden] { display: none; }
+.form-status.is-success {
+  background: #ecfdf5; border-color: #a7f3d0; color: #065f46;
+}
+.form-status.is-error {
+  background: #fef2f2; border-color: #fecaca; color: #991b1b;
+}
+.form-status p { margin: 0; color: inherit; }
+.form-status-actions {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px;
+}
+.form-status-actions .btn { padding: .6em 1em; font-size: .88rem; }
+
+.wa-float {
+  position: fixed; right: 22px; bottom: 22px; z-index: 45;
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 12px 18px; border-radius: 999px;
+  background: #15803d; color: #fff; font-weight: 700; font-size: .94rem;
+  box-shadow: 0 14px 32px -10px rgba(15, 13, 46, .45);
+  text-decoration: none !important; transition: transform .18s ease, background .18s ease;
+}
+.wa-float svg { width: 22px; height: 22px; flex: none; }
+.wa-float:hover { background: #166534; color: #fff; transform: translateY(-2px); }
+.wa-float:focus-visible { outline: 3px solid var(--saffron); outline-offset: 2px; }
+@media (max-width: 560px) {
+  .wa-float {
+    right: 16px; bottom: 16px; width: 54px; height: 54px;
+    padding: 0; justify-content: center;
+  }
+  .wa-float span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-float { transition: none; }
+}
+@media print {
+  .wa-float { display: none; }
+}
+

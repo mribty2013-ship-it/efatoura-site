@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261215">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261219">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,16 +61,17 @@
         "name": "eFatoura",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows 10, Windows 11, Android, Web",
+        "softwareVersion": "1.16.0",
         "inLanguage": "fr-MA",
         "url": "https://efatoura.ma/",
         "downloadUrl": "https://efatoura.ma/telecharger.html",
         "screenshot": "https://efatoura.ma/assets/img/cockpit.png",
-        "description": "Logiciel 100 % marocain de facturation et de comptabilité pour les entreprises et leurs cabinets : factures conformes, TVA, paie, collaboration comptable et préparation à la facture électronique DGI.",
+        "description": "Logiciel 100 % marocain de facturation et de comptabilité pour les entreprises de toutes tailles et leurs cabinets : factures conformes, TVA, paie, collaboration comptable et préparation à la facture électronique DGI.",
         "offers": {
           "@type": "Offer",
-          "url": "https://efatoura.ma/contact.html",
-          "priceCurrency": "MAD",
-          "availability": "https://schema.org/InStock"
+          "url": "https://efatoura.ma/app/",
+          "availability": "https://schema.org/InStock",
+          "description": "Essai autonome gratuit 30 jours, sans démonstration obligatoire."
         },
         "publisher": { "@id": "https://efatoura.ma/#organisation" }
       },
@@ -96,10 +97,18 @@
           },
           {
             "@type": "Question",
+            "name": "Puis-je essayer eFatoura sans démonstration ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. L'essai autonome gratuit de 30 jours démarre immédiatement dans le navigateur, sans démonstration obligatoire. Une démonstration reste disponible si vous souhaitez un accompagnement."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Sur quels appareils fonctionne eFatoura ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Windows 1.14.1 avec mises à jour automatiques, version navigateur, et APK Android 1.15.0 hors Google Play. iPhone et Mac ne sont pas encore disponibles."
+              "text": "Windows 1.16.0 avec mises à jour automatiques, version navigateur 1.16.0, et APK Android 1.16.0 hors Google Play. iPhone et Mac ne sont pas encore disponibles."
             }
           }
         ]
@@ -120,11 +129,12 @@
       <li><a href="cabinets.html">Cabinets &amp; experts</a></li>
       <li><a href="securite.html">Sécurité &amp; conformité</a></li>
       <li><a href="telecharger.html">Télécharger</a></li>
+      <li class="nav-demo"><a href="/app/">Essai autonome gratuit 30 jours</a></li>
       <li class="nav-demo"><a href="telecharger.html">Télécharger pour Windows</a></li>
       <li class="nav-demo"><a href="contact.html">Demander une démo</a></li>
     </ul>
     <div class="nav-cta">
-      <a class="btn btn-outline" href="/app/">Ouvrir l'application</a>
+      <a class="btn btn-outline" href="/app/">Essai 30 jours</a>
       <a class="btn btn-primary" href="contact.html">Demander une démo</a>
       <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
@@ -140,13 +150,14 @@
         <h1>Le logiciel de facturation et de comptabilité <em>100 % marocain</em>.</h1>
         <p class="lead">Pour toutes les entreprises, de l'auto-entrepreneur au grand groupe, et pour leurs cabinets comptables et experts-comptables. Factures conformes, factures fournisseurs reçues automatiquement, TVA, paie et comptable connecté : eFatoura applique les règles marocaines pour vous et prépare déjà la facture électronique de la DGI.</p>
         <div class="hero-actions">
-          <a class="btn btn-saffron" href="contact.html">Demander une démo gratuite
+          <a class="btn btn-saffron" href="/app/">Essai autonome gratuit 30 jours
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="contact.html">Demander une démo</a>
         </div>
         <ul class="proof">
-          <li><b>Windows</b><span>application publiée pour Windows 10 et 11</span></li>
-          <li><b>Navigateur</b><span>en ligne, sans installation</span></li>
-          <li><b>Android</b><span>APK 1.15.0, hors Google Play</span></li>
+          <li><b>Windows</b><span>version 1.16.0 pour Windows 10 et 11</span></li>
+          <li><b>Navigateur</b><span>version 1.16.0, sans installation</span></li>
+          <li><b>Android</b><span>APK 1.16.0, hors Google Play</span></li>
         </ul>
       </div>
       <div class="hero-visual">
@@ -242,17 +253,17 @@
       <div class="section-head reveal">
         <span class="eyebrow">Où l'utiliser</span>
         <h2>Windows et navigateur</h2>
-        <p>L'application à installer est publiée pour Windows 10 et 11, en version 1.14.1. La version navigateur est en ligne sur ce site. L'APK Android 1.15.0 se télécharge aussi. iPhone et Mac ne le sont pas encore.</p>
+        <p>L'application à installer est publiée pour Windows 10 et 11, en version 1.16.0. La version navigateur 1.16.0 est en ligne sur ce site. L'APK Android 1.16.0 se télécharge aussi. iPhone et Mac ne le sont pas encore.</p>
       </div>
       <div class="grid grid-3">
         <div class="card reveal"><h3>Windows</h3><p>Application à installer pour Windows 10 et 11, avec mises à jour automatiques et travail hors connexion.</p></div>
         <div class="card reveal"><h3>Mac, Linux et Chromebook</h3><p>Ouvrez la <a href="/app/">version navigateur</a>. L'application Mac à installer n'est pas encore publiée.</p></div>
-        <div class="card reveal"><h3>Android et iPhone</h3><p>L'APK Android 1.15.0 se télécharge sur la page Télécharger. Il n'est pas sur Google Play. L'iPhone n'est pas encore sur l'App Store.</p></div>
+        <div class="card reveal"><h3>Android et iPhone</h3><p>L'APK Android 1.16.0 se télécharge sur la page Télécharger. Il n'est pas sur Google Play. L'iPhone n'est pas encore sur l'App Store.</p></div>
         <div class="card reveal"><h3>Tablettes</h3><p>La <a href="/app/">version navigateur</a> s'ouvre sur une tablette. Il n'y a pas encore d'application iPad ni tablette Android à installer.</p></div>
         <div class="card reveal"><h3>Anciens PC</h3><p>Pas besoin d'une machine puissante : un PC de bureau courant sous Windows 10 ou 11 suffit.</p></div>
         <div class="card reveal"><h3>Plusieurs utilisateurs</h3><p>Dirigeant, employés, valideur et comptable travaillent en même temps, chacun sur son appareil, avec ses propres droits.</p></div>
       </div>
-      <p class="center reveal" style="margin-top:30px"><a class="btn btn-primary" href="telecharger.html">Télécharger eFatoura</a></p>
+      <p class="center reveal" style="margin-top:30px"><a class="btn btn-primary" href="/app/">Essai autonome gratuit 30 jours</a> <a class="btn btn-outline" href="telecharger.html" style="margin-left:12px">Télécharger eFatoura</a></p>
     </div>
   </section>
 
@@ -407,6 +418,17 @@
         <h2>Une plateforme solide, vérifiée à chaque version</h2>
         <p>Vos factures engagent votre société devant vos clients, votre comptable et l'administration fiscale. eFatoura est conçue pour qu'aucun chiffre ne se perde et qu'aucune pièce ne puisse être modifiée en silence.</p>
       </div>
+      <div class="load-proof reveal">
+        <p class="eyebrow">Tests de charge vérifiés</p>
+        <h3>Charge réelle, résultats mesurés</h3>
+        <p>Lors des tests de charge, la plateforme a tenu 1&nbsp;000 sociétés et 234&nbsp;025 écritures, sans défaut d'équilibre ni de TVA. Cent comptables ont travaillé en même temps, chacun servi en moins d'une seconde.</p>
+        <ul class="load-proof-stats">
+          <li><b>1&nbsp;000</b><span>sociétés</span></li>
+          <li><b>234&nbsp;025</b><span>écritures</span></li>
+          <li><b>0</b><span>défaut d'équilibre ni de TVA</span></li>
+          <li><b>100</b><span>comptables simultanés, sous la seconde</span></li>
+        </ul>
+      </div>
       <div class="grid grid-3">
         <div class="card reveal"><h3>Contrôles avant chaque version</h3><p>TVA, avoirs, paie, trésorerie, stock, droits d'accès et facture électronique sont revérifiés avant chaque nouvelle version.</p></div>
         <div class="card reveal"><h3>Factures scellées</h3><p>Contrôlée puis scellée par une empreinte numérique à l'émission, une facture ne se modifie plus : toute correction passe par un avoir, comme l'exige la règle comptable.</p></div>
@@ -457,8 +479,10 @@
           <p>Une facture émise est scellée et ne peut plus être modifiée : vous établissez un avoir, qui la corrige proprement et reste tracé, comme l'exige la règle comptable.</p></details>
         <details class="reveal"><summary>Mes données sont-elles protégées ?</summary>
           <p>Chaque société est cloisonnée, les accès sont contrôlés par rôle et peuvent exiger la double authentification, et chaque action est inscrite au journal d'audit. Les obligations de la loi 09‑08 sont prises en charge dans l'espace juridique.</p></details>
+        <details class="reveal"><summary>Puis-je essayer eFatoura sans démonstration ?</summary>
+          <p>Oui. L'<a href="/app/">essai autonome gratuit de 30 jours</a> démarre immédiatement dans le navigateur, sans démonstration obligatoire. Une <a href="contact.html">démonstration</a> reste disponible si vous souhaitez un accompagnement.</p></details>
         <details class="reveal"><summary>Sur quels appareils fonctionne eFatoura ?</summary>
-          <p>L'application à installer est disponible sur Windows 1.14.1, avec mises à jour automatiques. La version navigateur est à jour ; l'APK Android est en 1.15.0. iPhone et Mac ne le sont pas encore.</p></details>
+          <p>L'application à installer est disponible sur Windows 1.16.0, avec mises à jour automatiques. La version navigateur est en 1.16.0 ; l'APK Android est en 1.16.0. iPhone et Mac ne le sont pas encore.</p></details>
       </div>
     </div>
   </section>
@@ -468,10 +492,10 @@
     <div class="container">
       <div class="dark-band reveal">
         <h2>Passez à un logiciel marocain, prêt en quelques minutes.</h2>
-        <p>Une démonstration de 20 minutes suffit pour voir le circuit complet sur votre propre activité, avec un interlocuteur au Maroc.</p>
+        <p>Démarrez l'essai autonome gratuit de 30 jours, sans démonstration obligatoire. Si vous préférez un accompagnement, une démonstration de 20 minutes reste disponible avec un interlocuteur au Maroc.</p>
         <div class="hero-actions">
-          <a class="btn btn-saffron" href="contact.html">Demander une démo</a>
-          <a class="btn btn-ghost" href="telecharger.html">Télécharger eFatoura</a>
+          <a class="btn btn-saffron" href="/app/">Essai autonome gratuit 30 jours</a>
+          <a class="btn btn-ghost" href="contact.html">Demander une démo</a>
         </div>
       </div>
     </div>
@@ -495,6 +519,7 @@
         <li><a href="a-propos.html">Notre histoire</a></li>
       </ul></div>
       <div><h4>Contact</h4><ul>
+        <li><a href="/app/">Essai autonome gratuit 30 jours</a></li>
         <li><a href="contact.html">Demander une démo</a></li>
         <li><a href="mailto:factures@efatoura.ma">factures@efatoura.ma</a></li>
         <li><a href="tel:+212669797991">06 69 79 79 91</a></li>
